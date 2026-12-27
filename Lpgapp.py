@@ -5,7 +5,7 @@ import numpy as np
 import joblib
 
 # Load trained model
-model = joblib.load("model.pkl")
+model = joblib.load("linear_model(1).pkl")
 
 # Page configuration
 st.set_page_config(
